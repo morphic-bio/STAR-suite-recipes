@@ -112,3 +112,14 @@ workflows:
     schema_file: workflows/multiome_mudata_builder.yaml
     visibility: public
     applications: [cli, workbench, temporal]
+
+  - id: starsuite.official/partitioned-bulk-pe-alignment
+    logical_id: partitioned-bulk-pe-alignment
+    version: "1.7.0"
+    title: Partitioned bulk paired-end alignment
+    summary: Validate a provider-neutral partition manifest, align partitions, and gather BAMs.
+    kind: shell_workflow
+    entry_script: scripts/run_partitioned_bulk_pe_alignment.sh
+    schema_file: workflows/partitioned_bulk_pe_alignment.yaml
+    visibility: public
+    applications: [cli, workbench, temporal]

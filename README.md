@@ -40,3 +40,7 @@ this repository are open source under the MIT License.
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/OWNERSHIP.md](docs/OWNERSHIP.md),
 and [docs/PARTITION_MANIFEST_CONTRACT.md](docs/PARTITION_MANIFEST_CONTRACT.md).
 
+Reusable execution settings are separate from recipe identity. The profile
+index includes generic Lustre, PSC Bridges-2, and Temporal/Slurm policies under
+`profiles/`; project catalogs supply private accounts, roots, and delivery
+settings without copying the workflows.
