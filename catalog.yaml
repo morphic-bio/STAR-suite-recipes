@@ -1,0 +1,5 @@
+schema: biodepot.recipe_catalog/v1
+id: starsuite-official
+namespace: starsuite.official
+version: "1.7.0"
+workflows: []
